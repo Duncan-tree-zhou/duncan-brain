@@ -1,0 +1,30 @@
+# Agent & local scratch workspace (never commit transient work)
+.scratch/
+scratch/
+tmp/
+
+# OS & editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# Local tool / harness caches
+.claude/settings.local.json
+.cursor/
+.codex/
